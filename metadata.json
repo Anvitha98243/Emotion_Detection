@@ -1,0 +1,8 @@
+{
+  "name": "VocalIQ: AI Emotion Detection",
+  "description": "Real-time multilingual voice emotion detection and smart reply system using Gemini Multimodal.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
